@@ -1,48 +1,77 @@
 <!doctype html>
 <html lang="ja">
   <head>
-    <meta charset="utf-8" />
-    <link
-      rel="stylesheet"
-      href="https://cdnjs.cloudflare.com/ajax/libs/normalize/8.0.1/normalize.min.css"
-    />
-    <link rel="stylesheet" href="codecamp.css" />
+    <meta charset="UTF-8" />
+    <title>お料理紹介</title>
     <style>
-      h1 {
-        color: yellow;
-        border-bottom: dashed 3px #fff;
-        border-top: dashed 3px #fff;
-        font-size: 24px;
-        text-align: center;
-        padding: 5px 0;
+      img {
+        width: 300px;
+        height: 300px;
+        object-fit: cover; /* 一番よく使う */
+      }
+      #wrapper {
+        border: solid 1px;
+        max-width: 700px;
+        margin: 0 auto;
+        width: 100%;
       }
 
-      p,
-      a {
-        font-size: 16px;
+      #main {
+        overflow: hidden;
+        display: flex;
+        gap: 10px;
+      }
+      @media screen and (max-width: 768px) {
+        #main {
+          flex-direction: column;
+        }
       }
 
-      body {
-        background-color: #000;
-      }
-
-      p {
-        color: #fff;
+      nav,
+      article,
+      aside {
+        border: solid 1px;
       }
     </style>
   </head>
   <body>
-    <h1>桃太郎</h1>
-    <p>むかしむかし、あるところに。<br /><br />GITのテスト</p>
-    <ul>
-      <li>仕事</li>
-      <li>趣味</li>
-    </ul>
-    <ol>
-      <li>仕事</li>
-      <li>趣味</li>
-    </ol>
-    -->
-    <a href="https://codecamp.jp/">CodeCamp</a>
+    <div id="wrapper">
+      <header>
+        <h1>お料理紹介</h1>
+        <p>当サイトは様々な料理の紹介をしております。</p>
+        <picture>
+          <source media="(max-width: 768px)" srcset="kobe.webp" />
+          <source media="(min-width: 769px)" srcset="kyoto.webp" />
+          <img src="default.jpg" alt="料理" />
+        </picture>
+      </header>
+
+      <div id="main">
+        <nav class="flex-item">
+          <h2>カテゴリ</h2>
+          <ul>
+            <li><a href="#">野菜</a></li>
+            <li><a href="#">お肉</a></li>
+            <li><a href="#">魚</a></li>
+            <li><a href="#">麺</a></li>
+            <li><a href="#">デザート</a></li>
+          </ul>
+        </nav>
+
+        <article class="flex-item">
+          <h2>洋食 肉料理</h2>
+          <div class="img-box">画像が入ります</div>
+          <p>自慢の一品です。甘いソースを絡めてお召し上がりください。</p>
+        </article>
+
+        <aside class="flex-item">
+          <div class="ad-box">広告が入ります</div>
+        </aside>
+      </div>
+
+      <footer>
+        <p>Copyright © TribeUniv All Rights Reserved.</p>
+      </footer>
+    </div>
   </body>
 </html>

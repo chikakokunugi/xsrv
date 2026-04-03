@@ -5,6 +5,9 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="format-detection" content="telephone=no">
 <title>Privacy – 神戸・大阪 歯科開業、設計・施工デザインオフィス プラスワン</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@300;400;500;700&display=swap" rel="stylesheet">
 <style>
 *, *::before, *::after { box-sizing: border-box; }
 body, html {
@@ -12,7 +15,7 @@ body, html {
   padding: 0;
   background: #fff;
   width: 100%;
-  font-family: 'Arial', sans-serif;
+  font-family: 'Noto Serif JP', serif;
   scroll-behavior: smooth;
 }
 
