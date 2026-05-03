@@ -54,7 +54,7 @@ nav {
 
 nav a {
   text-decoration: none;
-  color: #222;
+  color: #595757;
   font-size: 0.85rem;
   font-weight: 600;
   letter-spacing: 0.1em;
@@ -70,7 +70,7 @@ nav a:not(.nav-contact):not([aria-label])::after {
   left: 0;
   width: 100%;
   height: 1px;
-  background: #222;
+  background: #595757;
   transform: scaleX(0);
   transform-origin: left;
   transition: transform 0.3s ease;
@@ -100,7 +100,7 @@ nav a:not(.nav-contact):not([aria-label]):hover { color: #000; }
   margin-left: 4px;
 }
 .nav-icons a {
-  color: #222;
+  color: #595757;
   font-size: 1rem;
   display: flex;
   align-items: center;
@@ -123,7 +123,7 @@ nav a:not(.nav-contact):not([aria-label]):hover { color: #000; }
 }
 
 .panel:nth-child(n+2) {
-  margin-left: -50px;
+  margin-left: -140px;
 }
 
 .panel:nth-child(1),
@@ -131,15 +131,15 @@ nav a:not(.nav-contact):not([aria-label]):hover { color: #000; }
 .panel:nth-child(3),
 .panel:nth-child(4),
 .panel:nth-child(5) {
-  clip-path: polygon(0 0, calc(100% - 50px) 0, 100% 20%, 100% 100%, 0 100%);
+  clip-path: polygon(0 0, calc(100% - 100px) 0, 100% 100px, 100% 100%, 0 100%);
 }
 
 .panel:nth-child(1) { width: 43vw; z-index: 6; }
-.panel:nth-child(2) { width: calc((57vw + 250px) / 5); z-index: 5; }
-.panel:nth-child(3) { width: calc((57vw + 250px) / 5); z-index: 4; }
-.panel:nth-child(4) { width: calc((57vw + 250px) / 5); z-index: 3; }
-.panel:nth-child(5) { width: calc((57vw + 250px) / 5); z-index: 2; }
-.panel:nth-child(6) { width: calc((57vw + 250px) / 5); z-index: 1; }
+.panel:nth-child(2) { width: calc((57vw + 700px) / 5); z-index: 5; }
+.panel:nth-child(3) { width: calc((57vw + 700px) / 5); z-index: 4; }
+.panel:nth-child(4) { width: calc((57vw + 700px) / 5); z-index: 3; }
+.panel:nth-child(5) { width: calc((57vw + 700px) / 5); z-index: 2; }
+.panel:nth-child(6) { width: calc((57vw + 700px) / 5); z-index: 1; }
 
 .img-track {
   position: absolute;
@@ -203,18 +203,26 @@ nav a:not(.nav-contact):not([aria-label]):hover { color: #000; }
     display: none;
   }
 
-  /* clip-pathは2枚目のみ */
+  /* タブレット・モバイルはオフセット60px（45°、縦も小さく） */
+  .panel:nth-child(n+2) {
+    margin-left: -60px;
+  }
+
+  /* clip-path: 1・2枚目ともモバイルサイズ */
+  .panel:nth-child(1) {
+    clip-path: polygon(0 0, calc(100% - 60px) 0, 100% 60px, 100% 100%, 0 100%);
+  }
   .panel:nth-child(2) {
-    clip-path: polygon(0 0, calc(100% - 50px) 0, 100% 20%, 100% 100%, 0 100%);
+    clip-path: polygon(0 0, calc(100% - 60px) 0, 100% 60px, 100% 100%, 0 100%);
   }
   .panel:nth-child(3) {
     clip-path: none;
   }
 
-  /* 1枚目を60vw、2・3枚目で残りを均等に: 60vw + W×2 - 50px×2 = 100vw → W = (40vw + 100px) / 2 */
+  /* 1枚目を60vw、2・3枚目で残りを均等に: 60vw + W×2 - 60px×2 = 100vw → W = (40vw + 120px) / 2 */
   .panel:nth-child(1) { width: 60vw; }
-  .panel:nth-child(2) { width: calc((40vw + 100px) / 2); }
-  .panel:nth-child(3) { width: calc((40vw + 100px) / 2); }
+  .panel:nth-child(2) { width: calc((40vw + 120px) / 2); }
+  .panel:nth-child(3) { width: calc((40vw + 120px) / 2); }
 }
 
 @media (max-width: 480px) {
@@ -403,7 +411,7 @@ nav a:not(.nav-contact):not([aria-label]):hover { color: #000; }
 .furniture-img {
   flex: 1;
   width: 0;
-  aspect-ratio: 1 / 1;
+  aspect-ratio: 3 / 4;
   object-fit: cover;
 }
 
@@ -478,7 +486,7 @@ nav a:not(.nav-contact):not([aria-label]):hover { color: #000; }
   overflow: hidden;
   position: relative;
   background: #ccc;
-  aspect-ratio: 1 / 1;
+  aspect-ratio: 4 / 5;
   cursor: pointer;
 }
 .works-card.is-pressed {
@@ -760,22 +768,22 @@ nav a:not(.nav-contact):not([aria-label]):hover { color: #000; }
     min-width: 60px;
   }
   .workflow-num img {
-    width: 55px;
+    width: 42px;
   }
 }
 .workflow-num img {
   position: absolute;
   display: block;
-  bottom: -25px;
+  bottom: -8px;
   right: 0;
-  width: 70px;
+  width: 52px;
   height: auto;
 }
 
 .workflow-heading {
   font-size: 1.2rem;
   font-weight: 700;
-  color: #222;
+  color: #595757;
   padding: 0 0 7px 20px;
   border-bottom: 1px solid #ccc;
   vertical-align: bottom;
@@ -917,9 +925,9 @@ nav a:not(.nav-contact):not([aria-label]):hover { color: #000; }
   .workflow-item tr:first-child .workflow-num img {
     position: absolute;
     display: block;
-    bottom: -18px;
+    bottom: -5px;
     left: 0;
-    width: 55px;
+    width: 42px;
   }
   .workflow-item tr:first-child .workflow-heading {
     width: auto !important;
@@ -998,7 +1006,7 @@ nav a:not(.nav-contact):not([aria-label]):hover { color: #000; }
 .footer-company {
   font-size: 1rem;
   font-weight: 500;
-  color: #222;
+  color: #595757;
   margin: 0 0 16px;
   line-height: 1.2;
 }
@@ -1010,7 +1018,7 @@ nav a:not(.nav-contact):not([aria-label]):hover { color: #000; }
 
 .footer-address {
   font-size: 0.85rem;
-  color: #222;
+  color: #595757;
   line-height: 1.6;
   margin: 0;
 }
@@ -1028,7 +1036,7 @@ nav a:not(.nav-contact):not([aria-label]):hover { color: #000; }
 
 .footer-nav a {
   text-decoration: none;
-  color: #222;
+  color: #595757;
   font-size: 0.75rem;
   font-weight: 600;
   letter-spacing: 0.1em;
@@ -1045,7 +1053,7 @@ nav a:not(.nav-contact):not([aria-label]):hover { color: #000; }
 .footer-instagram {
   display: flex;
   align-items: center;
-  color: #222;
+  color: #595757;
 }
 
 .footer-copy {
@@ -1082,7 +1090,7 @@ nav a:not(.nav-contact):not([aria-label]):hover { color: #000; }
 
 <!-- HEADER -->
 <header>
-  <a class="header-logo" href="#"><img class="" src="logo_v2.png" alt="プラスワンのロゴ画像"></a>
+  <a class="header-logo" href="#"><img class="" src="logo_v3.png" alt="プラスワンのロゴ画像"></a>
   <nav>
     <a href="#works">WORKS</a>
     <a href="#workflow">WORKFLOW</a>
@@ -1113,10 +1121,8 @@ nav a:not(.nav-contact):not([aria-label]):hover { color: #000; }
     <h2 class="philosophy-heading"><img class="" src="img/h2/Philosophy_v2.png" alt="Philosophy"></h2>
     <h3 class="philosophy-sub">プラスワンは、クリニックを<br class="br-sp">トータルプロデュースする企業です。</h3>
     <p class="philosophy-body">
-		プラスワンは医療業界で培った豊富な経験と知識と<br>
-		5つのキーワードとオリジナルツールで、「愛されるクリニック」をご提案いたします。<br>
-		医療業界を通じて社会貢献を行うプラスワンは、<br>
-そうありつづけることをお約束いたします。
+		医療業界で培ったノウハウを最大限に活かして、<br>
+		「愛されるクリニック」をご提案いたします。
     </p>
   </div>
 </section>
@@ -1126,13 +1132,13 @@ nav a:not(.nav-contact):not([aria-label]):hover { color: #000; }
   <div class="furniture-title"><img src="img/h2/OriginalFurnitureFactory.png" alt="Original Furniture Factory"></div>
   <div class="furniture-inner">
     <div class="furniture-left">
-      <img class="furniture-logo" src="img/shintec.png" alt="ShinTEC">
+      <img class="furniture-logo" src="img/shintec_v2.png" alt="ShinTEC">
       <p class="furniture-body">医院にマッチする、素材、機能性、<br>デザイン性にこだわる、自社独自の工場でオリジナル家具制作</p>
     </div>
     <div class="furniture-images">
-      <img class="furniture-img" src="img/original1.png" alt="オリジナル家具1">
-      <img class="furniture-img" src="img/original2.png" alt="オリジナル家具2">
-      <img class="furniture-img" src="img/original3.png" alt="オリジナル家具3">
+      <img class="furniture-img" src="img/original1_v2.png" alt="オリジナル家具1">
+      <img class="furniture-img" src="img/original2_v2.png" alt="オリジナル家具2">
+      <img class="furniture-img" src="img/original3_v2.png" alt="オリジナル家具3">
     </div>
   </div>
 </section>
@@ -1226,17 +1232,28 @@ nav a:not(.nav-contact):not([aria-label]):hover { color: #000; }
     <h2 class="workflow-title"><img class="" src="img/h2/Workflow_v2.png" alt="Philosophy"></h2>
 <table class="workflow-item">
   <tr>
-    <td class="workflow-num"><img src="img/num-01.png" alt="01"></td>
-    <td class="workflow-heading">ヒアリング・打ち合わせ</td>
+    <td class="workflow-num"><img src="img/num/num-01.png" alt="01"></td>
+    <td class="workflow-heading">ヒアリング</td>
   </tr>
   <tr>
     <td></td>
     <td class="workflow-body">お客様からお問い合わせをいただいたら、ヒアリングを行います。<br>イメージやご要望をお聞きします。</td>
   </tr>
 </table>
+	     <table class="workflow-item">
+      <tr>
+        <td class="workflow-num"><img src="img/num/num-02.png" alt="02"></td>
+        <td class="workflow-heading">現地調査</td>
+      </tr>
+      <tr>
+        <td></td>
+        <td class="workflow-body">物件条件、各寸法、設備状況など細かく調査を行います。</td>
+      </tr>
+    </table>
+
     <table class="workflow-item">
       <tr>
-        <td class="workflow-num"><img src="img/num-02.png" alt="02"></td>
+        <td class="workflow-num"><img src="img/num/num-03.png" alt="03"></td>
         <td class="workflow-heading">プランニング</td>
       </tr>
       <tr>
@@ -1247,7 +1264,7 @@ nav a:not(.nav-contact):not([aria-label]):hover { color: #000; }
 
     <table class="workflow-item">
       <tr>
-        <td class="workflow-num"><img src="img/num-03.png" alt="03"></td>
+        <td class="workflow-num"><img src="img/num/num-04.png" alt="04"></td>
         <td class="workflow-heading">プランの提案</td>
       </tr>
       <tr>
@@ -1258,8 +1275,8 @@ nav a:not(.nav-contact):not([aria-label]):hover { color: #000; }
 
     <table class="workflow-item">
       <tr>
-        <td class="workflow-num"><img src="img/num-04.png" alt="04"></td>
-        <td class="workflow-heading">見積もり・契約</td>
+        <td class="workflow-num"><img src="img/num/num-05.png" alt="05"></td>
+        <td class="workflow-heading">お見積もり・ご契約</td>
       </tr>
       <tr>
         <td></td>
@@ -1271,23 +1288,22 @@ nav a:not(.nav-contact):not([aria-label]):hover { color: #000; }
 
     <table class="workflow-item">
       <tr>
-        <td class="workflow-num"><img src="img/num-05.png" alt="05"></td>
-        <td class="workflow-heading">着工・引き渡し</td>
+        <td class="workflow-num"><img src="img/num/num-06.png" alt="06"></td>
+        <td class="workflow-heading">着工・お引き渡し</td>
       </tr>
       <tr>
         <td></td>
         <td class="workflow-body">事前に作成した工程表をもとに、スケジュールを守って工事を進めます。重要な工程では、お客様に立ち会っていただくこともあります。お客様からの確認や質問があれば、しっかりとお応えします。</td>
       </tr>
     </table>
-
-    <table class="workflow-item">
+	      <table class="workflow-item">
       <tr>
-        <td class="workflow-num"><img src="img/num-06.png" alt="06"></td>
+        <td class="workflow-num"><img src="img/num/num-07.png" alt="07"></td>
         <td class="workflow-heading">アフターケア</td>
       </tr>
       <tr>
         <td></td>
-        <td class="workflow-body">お客様との信頼関係を構築すると、末永くお付き合いいただくことができます。</td>
+        <td class="workflow-body">お客様との関係は、お引き渡しで終わるわけではありません。<br>末永くお使い頂くためアフターケア、メンテナンスなども含めたお付き合いをさせて頂きます。</td>
       </tr>
     </table>
   </div>
@@ -1358,17 +1374,17 @@ nav a:not(.nav-contact):not([aria-label]):hover { color: #000; }
 <script>
 const IMAGE_QUEUE = [
   'kobe.webp',
-  'himeji.webp',
+  'himeji_v2.webp',
   'osaka.webp',
   'kyoto.webp',
   'nara.webp',
-  'okayama.webp',
+  'okayama_v2.webp',
 ];
 const DURATION = 1.2;
 const INTERVAL = 2500;
 const EASE = 'power4.inOut';
 
-const CITY_LABELS = ['img/kobe_v2.png', 'img/himeji_v2.png', 'img/osaka_v2.png', 'img/kyoto_v2.png', 'img/nara_v2.png', 'img/okayama_v2.png'];
+const CITY_LABELS = ['img/kobe_v2.png', 'img/osaka_v2.png', 'img/kyoto_v2.png', 'img/himeji_v2.png', 'img/nara_v2.png', 'img/okayama_v2.png'];
 
 const panels = Array.from(document.querySelectorAll('.panel'));
 

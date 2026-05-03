@@ -52,7 +52,7 @@ nav {
 
 nav a {
   text-decoration: none;
-  color: #222;
+  color: #595757;
   font-size: 0.72rem;
   font-weight: 600;
   letter-spacing: 0.1em;
@@ -61,14 +61,14 @@ nav a {
   position: relative;
   padding-bottom: 3px;
 }
-nav a:not(.nav-contact):not([aria-label])::after {
+nav a:not(.nav-contact):not([alria-label])::after {
   content: '';
   position: absolute;
   bottom: 0;
   left: 0;
   width: 100%;
   height: 1px;
-  background: #222;
+  background: #595757;
   transform: scaleX(0);
   transform-origin: left;
   transition: transform 0.3s ease;
@@ -98,7 +98,7 @@ nav a:not(.nav-contact):not([aria-label]):hover { color: #000; }
   margin-left: 4px;
 }
 .nav-icons a {
-  color: #222;
+  color: #595757;
   font-size: 1rem;
   display: flex;
   align-items: center;
@@ -406,7 +406,7 @@ nav a:not(.nav-contact):not([aria-label]):hover { color: #000; }
 .footer-company {
   font-size: 1rem;
   font-weight: 500;
-  color: #222;
+  color: #595757;
   margin: 0 0 16px;
   line-height: 1.2;
 }
@@ -418,7 +418,7 @@ nav a:not(.nav-contact):not([aria-label]):hover { color: #000; }
 
 .footer-address {
   font-size: 0.85rem;
-  color: #222;
+  color: #595757;
   line-height: 1.6;
   margin: 0;
 }
@@ -436,7 +436,7 @@ nav a:not(.nav-contact):not([aria-label]):hover { color: #000; }
 
 .footer-nav a {
   text-decoration: none;
-  color: #222;
+  color: #595757;
   font-size: 0.75rem;
   font-weight: 600;
   letter-spacing: 0.1em;
@@ -453,7 +453,7 @@ nav a:not(.nav-contact):not([aria-label]):hover { color: #000; }
 .footer-instagram {
   display: flex;
   align-items: center;
-  color: #222;
+  color: #595757;
 }
 
 .footer-copy {
@@ -549,7 +549,7 @@ nav a:not(.nav-contact):not([aria-label]):hover { color: #000; }
 
 <!-- HEADER -->
 <header>
-  <a class="header-logo" href="test.php"><img src="logo.png" alt="プラスワンのロゴ画像"></a>
+  <a class="header-logo" href="test.php"><img src="logo_v3.png" alt="プラスワンのロゴ画像"></a>
   <nav>
     <a href="test.php#works">WORKS</a>
     <a href="test.php#workflow">WORKFLOW</a>
